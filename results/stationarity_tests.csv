@@ -1,0 +1,4 @@
+,ADF_stat,ADF_p,KPSS_stat,KPSS_p
+Daily births,-4.8083,0.0001,1.613,0.01
+First difference,-12.6252,0.0,0.1874,0.1
+Weekly means,-1.8197,0.3707,0.9397,0.01
